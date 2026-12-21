@@ -166,9 +166,9 @@ To try AI replies, get a free key at console.groq.com and paste it in the app un
 | Briefing in SRS order; every fact shows its label and date; tap for source; report a fact | FR-BR-01, BR-02, VF-07, FB-03 | UI: place page |
 | Verification console: conflicts, stale facts, reports, unavailable fields | FR-AD, VF-05 | UI: Verify page |
 
-## AI usage log
+## AI usage
 
-The full Claude Code conversation that built this repository is in [`docs/ai-log/claude-code-session.md`](docs/ai-log/claude-code-session.md). It includes every user message and every Claude reply, plus a one-line entry for each tool call. API keys and personal email addresses are redacted.
+This repository was built with the help of Claude Code (Anthropic).
 
 ## Data sources and labels
 
